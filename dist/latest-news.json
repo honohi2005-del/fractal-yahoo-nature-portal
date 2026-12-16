@@ -3,24 +3,19 @@
   "feeds": {
     "major": [
       {
+        "title": "私的訓練 陸自隊員ら5人を逮捕",
+        "url": "https://news.yahoo.co.jp/pickup/6606509?source=rss",
+        "isNew": true
+      },
+      {
         "title": "G20 米大統領の「G2」演出目立つ",
         "url": "https://news.yahoo.co.jp/pickup/6606499?source=rss",
         "isNew": true
       },
       {
-        "title": "世界で341人拘束 報道の自由は",
-        "url": "https://news.yahoo.co.jp/pickup/6606497?source=rss",
+        "title": "私的訓練 報道後も内部説明一貫か",
+        "url": "https://news.yahoo.co.jp/pickup/6606501?source=rss",
         "isNew": true
-      },
-      {
-        "title": "私的訓練 口外で数百万円要求か",
-        "url": "https://news.yahoo.co.jp/pickup/6606496?source=rss",
-        "isNew": true
-      },
-      {
-        "title": "情報漏えい パーク24に行政指導",
-        "url": "https://news.yahoo.co.jp/pickup/6606490?source=rss",
-        "isNew": false
       },
       {
         "title": "最強開運日 宝くじ売り場に人人人",
@@ -28,270 +23,275 @@
         "isNew": false
       },
       {
-        "title": "AI同士が雑談するサイト 注目",
-        "url": "https://news.yahoo.co.jp/pickup/6606494?source=rss",
+        "title": "バンクシーが新作公開 ウェールズ",
+        "url": "https://news.yahoo.co.jp/pickup/6606508?source=rss",
         "isNew": false
       },
       {
-        "title": "偽造上申書の提出 JVA調査委認定",
-        "url": "https://news.yahoo.co.jp/pickup/6606500?source=rss",
+        "title": "織田翔希の決断 米国でも続々報道",
+        "url": "https://news.yahoo.co.jp/pickup/6606506?source=rss",
         "isNew": false
       },
       {
-        "title": "雄星 進路悩む織田翔希を思いやる",
-        "url": "https://news.yahoo.co.jp/pickup/6606493?source=rss",
+        "title": "横浜・織田翔希 巨人入りを決断",
+        "url": "https://news.yahoo.co.jp/pickup/6606504?source=rss",
+        "isNew": false
+      },
+      {
+        "title": "河合郁人と専属契約解除 STARTO",
+        "url": "https://news.yahoo.co.jp/pickup/6606505?source=rss",
         "isNew": false
       }
     ],
     "economy": [
       {
-        "title": "新型メルセデスAMG GT 4ドア クーペ オレンジ・レコード・パッケージ登場!!! ド派手なオレンジがスゴい!!!(GQ JAPAN)",
-        "url": "https://news.yahoo.co.jp/articles/cf4e15fc982c57805e6c3be7f52af51a1e18e8f1?source=rss",
+        "title": "東南アジア最強のLCC「エアアジア」に何が起きたのか？ 7140億円の流動負債！ 政府支援論まで浮上した航空王者の窮地(Merkmal)",
+        "url": "https://news.yahoo.co.jp/articles/2a1f9bfe3dff43c682fe84e033751cb1f220ea92?source=rss",
         "isNew": true
       },
       {
-        "title": "外国人客が殺到しすぎて“完全紹介制”に ビンテージアイウエア店「ソラックザーデ」の決断(WWDJAPAN.com)",
-        "url": "https://news.yahoo.co.jp/articles/fe9dc8135b8c68340318686f0897be839494990d?source=rss",
+        "title": "スバル新型「“7人乗り”ミニバンSUV」アセント導入で振り返る… 対極の“超小型”ミニバン「ドミンゴ」も凄かった！(くるまのニュース)",
+        "url": "https://news.yahoo.co.jp/articles/0b72c975661c6e1e39dd6792ec2e966d46edbed9?source=rss",
         "isNew": true
       },
       {
-        "title": "NY円、162円台前半(共同通信)",
-        "url": "https://news.yahoo.co.jp/articles/0fbdc8cd71affd9ee97962bc976391a282df6317?source=rss",
+        "title": "大韓航空、アシアナ統合 アジアでトップレベルに(共同通信)",
+        "url": "https://news.yahoo.co.jp/articles/6040cdd638d9e969c9d8652325f2f417b75da8dc?source=rss",
         "isNew": true
       },
       {
-        "title": "米11月小売売上高横ばい 消費はおおむね底堅く(共同通信)",
-        "url": "https://news.yahoo.co.jp/articles/be2d1de5c4398758fb2883e6cddf9fc1a27072cc?source=rss",
+        "title": "2027年4月から飲食料品は1％でも、2026年12月31日までに契約した定期便の前払い分は「8％」のまま。8％が残る契約日・代金・申込みの条件を一覧で見る(LIMO)",
+        "url": "https://news.yahoo.co.jp/articles/a64665dd3e085cf80710d431f328ff2adfd357ad?source=rss",
         "isNew": false
       },
       {
-        "title": "新型メルセデスAMG GLC 53登場!!!(GQ JAPAN)",
-        "url": "https://news.yahoo.co.jp/articles/8617aaffa9f691ff2e9ba1538875f5346e7ea2e7?source=rss",
+        "title": "ロレアルがアルマーニの株式10％を取得へ 約40年の提携関係を強化(WWDJAPAN.com)",
+        "url": "https://news.yahoo.co.jp/articles/0e8d7dbfab051cfba1505af2af4d355687b4207a?source=rss",
         "isNew": false
       },
       {
-        "title": "ハスクバーナ「モダンネイキッド」最新モデル キャストとスポーク、ホイールで個性を分けた2台！ 「Vitpilen 401」「Svartpilen 401」2027年1月発売へ(くるまのニュース)",
-        "url": "https://news.yahoo.co.jp/articles/3759d14e0c8d8fa15e3f85e99735ce84c0c465a2?source=rss",
+        "title": "「舐めすぎちゃうか」「芸人さんに対して」丸山隆平の“K批判”が物議→番組を観ればわかる“ただの悪口”とは言えない背景(東洋経済オンライン)",
+        "url": "https://news.yahoo.co.jp/articles/c5efa1a7b2d01a77ba03f860d6f618a399de3a41?source=rss",
         "isNew": false
       },
       {
-        "title": "【記念金貨】御在位10年・20年・30年の1万円金貨、金の買取価格で計算すると今いくら？(LIMO)",
-        "url": "https://news.yahoo.co.jp/articles/d5dccc3e134ba66780b7d86e2fe4ad6394d7ba82?source=rss",
+        "title": "【アドバンテスト／注目銘柄の最新決算を読む】半導体テスター「世界シェア70％超」へ 海外売上高比率99％、来期業績の鍵を握る「世界のAI投資拡大」(マネーポストWEB)",
+        "url": "https://news.yahoo.co.jp/articles/8bac9b8834e2edf64cc2f054e8bb99522cfb42e6?source=rss",
         "isNew": false
       },
       {
-        "title": "後期高齢者医療は交通事故のけがでも使える。事故日から原則30日以内に市区町村へ届け出たあと、医療費は誰が払う？(LIMO)",
-        "url": "https://news.yahoo.co.jp/articles/d14d9124cb2d5de50ceedabe9c5e312afa676da3?source=rss",
+        "title": "インドでシェア4割でも｢四輪だけでは生き残れない｣…スズキが2040年度までに\"1万機\"つくる意外なクルマ(プレジデントオンライン)",
+        "url": "https://news.yahoo.co.jp/articles/9a24943db69184f87103045a1194388237259d16?source=rss",
         "isNew": false
       }
     ],
     "entertainment": [
       {
-        "title": "『ポリティカルパン』が視聴者に問いかけた“政治への希望” 野木亜紀子の民主主義への思い(リアルサウンド)",
-        "url": "https://news.yahoo.co.jp/articles/fcd36ef0f442238dd1975df9b55eccff421afd85?source=rss",
+        "title": "『鬼滅の刃 無限城編 第二章』公開時期にファンの本音は？ 「時間より質を」待ち続ける一方で“年齢面”に心配も(マグミクス)",
+        "url": "https://news.yahoo.co.jp/articles/71baa42b08ab072398fceb04d700af2b526104f1?source=rss",
         "isNew": true
       },
       {
-        "title": "「絶対ほかにいい写真あったでしょ」43歳モデル妻の〝すっぴん？〟記念日ショット公開…稲本潤一さんにツッコミの声「無表情なのが気になる…」(西スポWEB OTTO!)",
-        "url": "https://news.yahoo.co.jp/articles/934590133b412a8d6e8a50e92bb7b7fb69bd573a?source=rss",
+        "title": "「指導役とされる現役隊員ら５人を逮捕しました」…「私的訓練」陸自３尉死亡…「ＴＨＥ ＴＩＭＥ，」安住紳一郎アナが速報(スポーツ報知)",
+        "url": "https://news.yahoo.co.jp/articles/23716592a6cf7a39d10a1c6f595b67f1af4f3fa5?source=rss",
         "isNew": true
       },
       {
-        "title": "「花より男子世代のワイ歓喜」井上真央の親友役から20年…39歳女優〝近影〟に「昔から大好き」「観てるドラマに出てると嬉しくなる」の声(西スポWEB OTTO!)",
-        "url": "https://news.yahoo.co.jp/articles/2f5113e04404fa6c1ffa8e19fa6db9a9a2fe59c6?source=rss",
+        "title": "《“つっかけ”サンダルで愛車からペタペタと…》滝川クリステル、過去に目撃されていた“安全運転からは望ましいものではない”姿(NEWSポストセブン)",
+        "url": "https://news.yahoo.co.jp/articles/d735bc3bbdc0e81f0dfd2f53b863b2488eec1167?source=rss",
         "isNew": true
       },
       {
-        "title": "“肺の異変”報告から約1週間 ミセス大森元貴（30）、雰囲気一変の姿に「これはヤバい」「イケメンすぎてビックリしました」など驚きの声(ABEMA TIMES)",
-        "url": "https://news.yahoo.co.jp/articles/ff0e10e9653385d1e0a3514dcdce084ef7eb711a?source=rss",
+        "title": "初速で衝撃相次いだ“FXアニメ”早くも最終話！ラストの『くるみちゃん』は「わたしのポジション」【先行カット】(オタク総研)",
+        "url": "https://news.yahoo.co.jp/articles/75ff0d17f2108ec3f45ba4deccda6c7ecc2a163e?source=rss",
         "isNew": false
       },
       {
-        "title": "山田孝之、クイズで不正解となり、1000人超の観客に向かい「スパイがいる。誰も信じない」＜「国民クイズ」狂乱パレード＞(WEBザテレビジョン)",
-        "url": "https://news.yahoo.co.jp/articles/5d475cea33511fc653e00c0108653d38e59419e1?source=rss",
+        "title": "剛力彩芽 制服姿で大人気女優と2S！撮影オフショットに「世界一可愛」「2人とも素敵」の声(スポニチアネックス)",
+        "url": "https://news.yahoo.co.jp/articles/f7b4e315ba3073415d6d41b2c061778a954e6c3d?source=rss",
         "isNew": false
       },
       {
-        "title": "「若い頃のギラギラが想像出来ない」伊武雅刀、77歳〝最新姿〟に「デスラー総統だぁ～」「痩せたな…」「オーラを感じる」の声(西スポWEB OTTO!)",
-        "url": "https://news.yahoo.co.jp/articles/78d31b64ade639813e28a626b78af40184e21728?source=rss",
+        "title": "磯村勇斗主演『台風の目』に鳴海唯、でんでん、猪狩蒼弥が出演 波呂家に関わる人物に(リアルサウンド)",
+        "url": "https://news.yahoo.co.jp/articles/8351d932a3ccad11c24205d33086851b22b1b73d?source=rss",
         "isNew": false
       },
       {
-        "title": "「テレビではいけ好かない感じだったけど…」ブレイクから15年、川越シェフ〝雰囲気ガラリ〟最新姿に「楽しそうな自然な感じ」「今の方がいい環境」(西スポWEB OTTO!)",
-        "url": "https://news.yahoo.co.jp/articles/d670a6ff3b439a304cfdf73207dfe17ab6b82388?source=rss",
+        "title": "新木優子 33歳の誕生日報告＆黒オフショルミニドレスＳにネットくぎづけ！「とっても美しい」「女神」(スポニチアネックス)",
+        "url": "https://news.yahoo.co.jp/articles/810405af0ec158b016dce9bd34f9c5807680faa0?source=rss",
         "isNew": false
       },
       {
-        "title": "セルアニメ調の魔法少女ローグライトACT『Bless You Again』Steam向けに2027年1月26日リリース決定！「賢者の石」を求めて何度もダンジョンに挑み、強くなれ(Game Spark)",
-        "url": "https://news.yahoo.co.jp/articles/8518960b1152b6a8e6d06b3408c9b6eaa8f240be?source=rss",
+        "title": "なぜ「ジョジョSBR」の人気に火がついたのか？世界配信で動き出した巨大経済圏(＠ＤＩＭＥ)",
+        "url": "https://news.yahoo.co.jp/articles/51b0750367b02418b777df58babb1fbb85663555?source=rss",
         "isNew": false
       }
     ],
     "sports": [
       {
-        "title": "【ラグビー】ブラックラムズ新加入のブレンダン・オーウェン、予定調和を壊して白星発進。(ラグビーリパブリック（ラグビーマガジン）)",
-        "url": "https://news.yahoo.co.jp/articles/952eaaf27e9a6890caa4663b653c7e8dcbb7cc4f?source=rss",
+        "title": "【ヤフコメで話題】「国際ドラフト導入の影響と進路選択」「ドジャース入団を巡る現実的判断」 - 若手有望選手の進路に揺れる声(Yahoo!ニュース オリジナル THE PAGE)",
+        "url": "https://news.yahoo.co.jp/articles/69be790b9ac170faa0f5e3988a0b3ebf551f20c3?source=rss",
         "isNew": true
       },
       {
-        "title": "ヤクルト・鈴木叶、〝叶肩〟目指して今オフも楽天・甲斐拓也に弟子入り「見習える部分たくさんある」 来季目標は盗塁阻止率4割(サンケイスポーツ)",
-        "url": "https://news.yahoo.co.jp/articles/cf17a06a2679c1d74eff102ec9a315cd23846b4f?source=rss",
+        "title": "【12月16日】PDC世界選手権2026/27 1回戦・昼セッションレビュー｜第13シードのロック敗退、ドーツ、オーウェンら2回戦進出(スポーティングニュース日本版)",
+        "url": "https://news.yahoo.co.jp/articles/3e9a3c5e6da0ea875d3c612f29585453d758cffe?source=rss",
         "isNew": true
       },
       {
-        "title": "【競輪】大みそかスタートのブランド新CM発表 スキマスイッチが競輪独特の人間臭さを歌い上げる(スポニチアネックス)",
-        "url": "https://news.yahoo.co.jp/articles/a5cbcc5488c23a9bcd7d16ef8320985157a403c4?source=rss",
+        "title": "2軍打率.299＆3本塁打… 阪神の“23歳若手捕手”もリストから漏れる…？！ 小島和哉のFA人的補償候補に注目(ベースボールチャンネル)",
+        "url": "https://news.yahoo.co.jp/articles/900fc8e772a608d148921546c95db7db53877c44?source=rss",
         "isNew": true
       },
       {
-        "title": "【蒲郡ボート】原豊土が上位級の１９号機を手に好発進を誓う「このエンジンを自分が乗りこなせるかですね」(東スポWEB)",
-        "url": "https://news.yahoo.co.jp/articles/56211849f8fda6d22b24a049c7bbbf2572ee1aed?source=rss",
+        "title": "【ヤフコメで話題】「織田投手の巨人入団決断に賛否」「メジャー挑戦断念の背景と今後への期待」 - 進路選択を巡る議論(Yahoo!ニュース オリジナル THE PAGE)",
+        "url": "https://news.yahoo.co.jp/articles/f51d7096cd7518ecec869e38012f6d3fcbf535b9?source=rss",
         "isNew": false
       },
       {
-        "title": "Ｇ大阪・明神智和監督「攻守ともに狙い通り」今季初リーグ戦連勝で１２月は１８位から暫定１３位まで浮上(スポーツ報知)",
-        "url": "https://news.yahoo.co.jp/articles/333deebc063a3676412cce50d5c53dd4cb806b0b?source=rss",
+        "title": "戦力外から77日…中日の“元ドラ3”が愛犬との2ショットを公開 引っ越し報告「ばいばいありがとう名古屋」(ベースボールチャンネル)",
+        "url": "https://news.yahoo.co.jp/articles/0b4771f2a5529e55f2421679dc83aaad3faa84a9?source=rss",
         "isNew": false
       },
       {
-        "title": "【GOAT】ISKA世界王座戦で激突する寺田匠「来年は日本の各団体王者を1人ずつ倒していこうと思ってるので、まずはSB王者を倒す」vs.山田彪太朗「視聴率100％を目指す」(ゴング格闘技)",
-        "url": "https://news.yahoo.co.jp/articles/887a871edad2e0bcfa4a107021ff80eb967d1c3a?source=rss",
+        "title": "カラバオ杯、4強のうち3チームが決定 鎌田大地＆冨安健洋所属のC・パレスは15季ぶりの準決勝進出、マンC＆リヴァプールが勝ち上がる(フットボールチャンネル)",
+        "url": "https://news.yahoo.co.jp/articles/d7e506b5be6d7d2b42901d20c1fc32078ca88312?source=rss",
         "isNew": false
       },
       {
-        "title": "G大阪DF池谷銀姿郎「カバーがあるからこそ思い切りいけた」柏FW細谷をシャットアウト(スポニチアネックス)",
-        "url": "https://news.yahoo.co.jp/articles/5774a67f31ac8eb5e5e70d360c3dcc19bd0f8e6b?source=rss",
+        "title": "【箱根駅伝】登録から外れた前回Ｖアンカー青学大・折田壮太「応援してくれる方々のためにも次回は走ります」(スポーツ報知)",
+        "url": "https://news.yahoo.co.jp/articles/a356a8b28a229d5a32862cea9aefb1f9c90f02b5?source=rss",
         "isNew": false
       },
       {
-        "title": "【陸上】北口榛花「夢の７０メートルにチャレンジ」色かぶりの真っ赤なドレスは「失敗したかな」(東スポWEB)",
-        "url": "https://news.yahoo.co.jp/articles/b20cf81a9f8cfcaa36bce2e17fcb4f9c9b41e8b7?source=rss",
+        "title": "「これで身長180cmあるからたまらん」 鹿島女子サポがSNS話題、正体は「なんとバレー選手」反響38万超(THE ANSWER)",
+        "url": "https://news.yahoo.co.jp/articles/0a30a468b2eaed102e9414b40b7f26ebba3561f3?source=rss",
         "isNew": false
       }
     ],
     "domestic": [
       {
-        "title": "混雑するフードコートで会計後、レシートに〝謎の表示〟 身に覚えのない請求に「何これ？」も「大した額ではないし別にいいや」(西日本新聞me)",
-        "url": "https://news.yahoo.co.jp/articles/ae12f7112cf87553c7c2753e0604dc6423309ab4?source=rss",
+        "title": "実家の墓にも嫁ぎ先の墓にも入らない…｢他人と同じ墓に入る｣と決めたシニアが片道2時間かけても集う場所(プレジデントオンライン)",
+        "url": "https://news.yahoo.co.jp/articles/c2a31f9b9da927a6cecb4a598c38eb7a7388264a?source=rss",
         "isNew": true
       },
       {
-        "title": "訓練参加漏らしたと3尉に金銭要求(共同通信)",
-        "url": "https://news.yahoo.co.jp/articles/32d18846d366e676d8eed60f02ce2b20d0711d1a?source=rss",
+        "title": "宇野千代は別の男と暮らしていたのに…尾崎士郎との破局から10年以上も振り回された\"千代の妹\"のその後(プレジデントオンライン)",
+        "url": "https://news.yahoo.co.jp/articles/33b9adf6e428a2b85bcbfc69764f7a32fbac380e?source=rss",
         "isNew": true
       },
       {
-        "title": "小沢グループの立憲議員5人が離党届を提出 年内にも新党結成へ(テレビ朝日系（ANN）)",
-        "url": "https://news.yahoo.co.jp/articles/9ee5df61b9852ed48b372acb1bf6e5f877a71c61?source=rss",
+        "title": "【自衛隊・私的訓練死亡事件】外交官を夢見た“空手少年”の命が奪われるまで かつての恩師が明かす「おとなしい感じで闘争心は強くなかった」(NEWSポストセブン)",
+        "url": "https://news.yahoo.co.jp/articles/d84dad8a5cbb0603940f4eebf3ebacd03c74a90b?source=rss",
         "isNew": true
       },
       {
-        "title": "患者女性に性的暴行疑いで逮捕の男性を不起訴処分 東京地検(テレビ朝日系（ANN）)",
-        "url": "https://news.yahoo.co.jp/articles/a0a7f31b65fa3c975cf2d3771528d8fc606cf5db?source=rss",
+        "title": "《“きつねダンス”姿のチアガールがナンパされ…》“日ハムチア似の女性”が成人向けコンテンツに登場、球団サイドは「当球団の女性ではない」と全面否定(NEWSポストセブン)",
+        "url": "https://news.yahoo.co.jp/articles/3e12d1000a4d5ffaf28f140aeaef581b5cfe2b82?source=rss",
         "isNew": false
       },
       {
-        "title": "「機動的な見直し」3文書に明記へ 与党内の不満受け 「時間切れ」の声も(テレビ朝日系（ANN）)",
-        "url": "https://news.yahoo.co.jp/articles/cd72b397bafff120630ba2ff9fd78dedfc88a016?source=rss",
+        "title": "「間違うて入ってきよんねん、何度も。不法侵入や」立ちション、騒音、タバコのポイ捨て…全国で勃発する中国系“民泊トラブル”(文春オンライン)",
+        "url": "https://news.yahoo.co.jp/articles/f98f9df4f8e0774019a7c7b86a293a443bd649ab?source=rss",
         "isNew": false
       },
       {
-        "title": "宗教法人格の不正利用対策ガイドラインを策定 文化庁(テレビ朝日系（ANN）)",
-        "url": "https://news.yahoo.co.jp/articles/64091cfd837c5a8a475a9ce8bcc77979200b4e5a?source=rss",
+        "title": "関芳弘文科相、補助金疑惑に新証言！ 「“口利き”テクを自慢げに披露していた」本人は働きかけ否定も…支援者が証言(文春オンライン)",
+        "url": "https://news.yahoo.co.jp/articles/2d1174deb7fad2e0f096d899a6d29e284afd61e1?source=rss",
         "isNew": false
       },
       {
-        "title": "栃木 男子生徒へのわいせつなど 教員懲戒免職 渋滞車中で飲酒の教員も(テレビ朝日系（ANN）)",
-        "url": "https://news.yahoo.co.jp/articles/5ea63b255063e7f843a021fbd00d3b74b6fd4dfd?source=rss",
+        "title": "ウーバーイーツ配達員が選ぶ極私的「今年の漢字」を発表！【チャリンコ爆走配達日誌】(週プレNEWS)",
+        "url": "https://news.yahoo.co.jp/articles/7a536d97de3e5e8ea32b7c16ac39bdb1e10c8921?source=rss",
         "isNew": false
       },
       {
-        "title": "宿泊客救助の米兵に感謝状、沖縄 8月のホテル火災で(共同通信)",
-        "url": "https://news.yahoo.co.jp/articles/3e81bfce0617abfa62c23dde5571519db8528f3e?source=rss",
+        "title": "アメリカで増える「専業主夫」。父親の6割が関心を示すも根強い偏見（海外）(BUSINESS INSIDER JAPAN)",
+        "url": "https://news.yahoo.co.jp/articles/3fc024a755e75b525fd5811bafbb867cbed76e4e?source=rss",
         "isNew": false
       }
     ],
     "world": [
       {
-        "title": "米4州が米中のAI大手を提訴(共同通信)",
-        "url": "https://news.yahoo.co.jp/articles/abb1c41e12d92e75c9faf941fe0cd2b8717e727b?source=rss",
+        "title": "「弁護士３人を退け」ＡＩで訴訟に勝利…大手保険会社相手に一審勝訴＝韓国(ハンギョレ新聞)",
+        "url": "https://news.yahoo.co.jp/articles/7e5921b13508af5ffba08eb16e025cb90a993a74?source=rss",
         "isNew": true
       },
       {
-        "title": "ロシア企業がAI使い外国人戦闘員採用か 勧誘文や渡航ルート考案 米大手3社が対策(テレビ朝日系（ANN）)",
-        "url": "https://news.yahoo.co.jp/articles/f46c41ace7f0b4d9d673250a3aaba79468e4f68b?source=rss",
+        "title": "習近平氏と2時間半の夕食会後、記者団を避けて立ち去ったトランプ氏(中央日報日本語版)",
+        "url": "https://news.yahoo.co.jp/articles/e18dc58ddd4d51f6dd05f658f3c88f780d04d932?source=rss",
         "isNew": true
       },
       {
-        "title": "英BBC受信料が全世帯負担へ テレビ離れ、抜本改革踏み切る(共同通信)",
-        "url": "https://news.yahoo.co.jp/articles/b8e613ada61e41460c9457e564ab1d65616fa568?source=rss",
+        "title": "トランプ後のアメリカを担う「第2のケネディ」か？ 中間選挙で大勝した民主党の39歳の上院議員の正体(ニューズウィーク日本版)",
+        "url": "https://news.yahoo.co.jp/articles/df214f4fdccb683170fd270bf259818258ea81a6?source=rss",
         "isNew": true
       },
       {
-        "title": "ロ、ウクライナが捕虜502人ずつ交換(共同通信)",
-        "url": "https://news.yahoo.co.jp/articles/d1dac8022393cf8751beb3e36fdb7dc824436101?source=rss",
+        "title": "今年の訪日韓国人、初めて1000万人を突破…訪問先は大阪、福岡、東京の順(中央日報日本語版)",
+        "url": "https://news.yahoo.co.jp/articles/7c9757c48aed712a917ead44f6c71e6963a3f080?source=rss",
         "isNew": false
       },
       {
-        "title": "線路を横断する子供のすぐそばに列車が...とっさに飛びのいて衝突を回避、監視カメラが捉えた間一髪の瞬間(ニューズウィーク日本版)",
-        "url": "https://news.yahoo.co.jp/articles/1b57d9db51527b11ada037fd8d09adcfa880ce3f?source=rss",
+        "title": "東京都の公立教師の月収は労働者平均の7割程度にしかならない(ニューズウィーク日本版)",
+        "url": "https://news.yahoo.co.jp/articles/925170882462090d9d271631b3644f54ab50d80b?source=rss",
         "isNew": false
       },
       {
-        "title": "マカオ税関が運び屋による密輸事案を直近5日間で7件摘発…大量のたばこ類や中古スマホ発見(マカオ新聞)",
-        "url": "https://news.yahoo.co.jp/articles/53450ccc0ffb4aae94bcabaf45e6b06b0a77733a?source=rss",
+        "title": "円安の終わりは欧州からやってくる。ECB新総裁人事から読む「円高シナリオ」世界経済に潜む2つの爆弾(BUSINESS INSIDER JAPAN)",
+        "url": "https://news.yahoo.co.jp/articles/5f63887f258c6f9317717ad2141d5ab01f900d5f?source=rss",
         "isNew": false
       },
       {
-        "title": "〔海外〕2026年11月の災害を振り返る(レスキューナウニュース)",
-        "url": "https://news.yahoo.co.jp/articles/96f136c79fc7bf54faf5e11a93d759764c51e150?source=rss",
+        "title": "韓米国防相「戦時作戦統制権移管の目標年、来年初めの発表に期待」（2）(中央日報日本語版)",
+        "url": "https://news.yahoo.co.jp/articles/649729d5509be1bb38613eae0f0548ea15fe4482?source=rss",
         "isNew": false
       },
       {
-        "title": "「苦労して納めた税金が…」トランプ政権による“ド派手”なクリスマス舞踏会に…ネット二分「もううんざり」「とても美しい」(BuzzFeed Japan)",
-        "url": "https://news.yahoo.co.jp/articles/1696eef3d45ed2cbbbe3aa213cc44e9785993846?source=rss",
+        "title": "韓米国防相「戦時作戦統制権移管の目標年、来年初めの発表に期待」（1）(中央日報日本語版)",
+        "url": "https://news.yahoo.co.jp/articles/c45051dee6781e56c2695cc0807ee6e5fe9eba9f?source=rss",
         "isNew": false
       }
     ],
     "it": [
       {
-        "title": "なぜauは「つながりやすさ」で5連覇できたのか？ 2.6GHz帯の5G転用と“ビッグデータ実測”の成果(ITmedia Mobile)",
-        "url": "https://news.yahoo.co.jp/articles/137a4702e465fc3c3e9f6e1eadb653af157fca14?source=rss",
+        "title": "NEC、AIだけの部署のAIエージェント社員が約200人に急増、年内に1000人規模へ(ビジネス＋IT)",
+        "url": "https://news.yahoo.co.jp/articles/a1fcabac621b8e10efe65c59ccf5ed745c20d908?source=rss",
         "isNew": true
       },
       {
-        "title": "米4州の司法長官、OpenAIやグーグルなどを提訴 高リスクAIの開発・公開停止を要求(ビジネス＋IT)",
-        "url": "https://news.yahoo.co.jp/articles/90ff3d04570944665e8a520b5a5451bf5267b9d5?source=rss",
+        "title": "アンソロピックCEOが語るAIの未来と懸念…ロングインタビューから見えた12の要点（海外）(BUSINESS INSIDER JAPAN)",
+        "url": "https://news.yahoo.co.jp/articles/a7ec4c6fdce0a8dce0b1e044fd9aae3b46424a34?source=rss",
         "isNew": true
       },
       {
-        "title": "トランプ米大統領、習近平にエヌビディア半導体輸出拡大の意向を示す──中国外務省が発表(Forbes JAPAN)",
-        "url": "https://news.yahoo.co.jp/articles/67cd7f51e2624979958bdd63796f9514b5582d2b?source=rss",
+        "title": "LinkedIn共同創業者「来年はサイバー・ハリケーンが到来する」…AIによる暗号解読に備え防御強化を訴え（海外）(BUSINESS INSIDER JAPAN)",
+        "url": "https://news.yahoo.co.jp/articles/aeab09fd8782bb97499bdca4070f3fd4892441ee?source=rss",
         "isNew": true
       },
       {
-        "title": "Museみたいな、dotsみたいな「Gemini エージェント」がキタ。しかも無料(ギズモード・ジャパン)",
-        "url": "https://news.yahoo.co.jp/articles/3b71d6984ae034b3672cdd9c0a41be5ee67d7146?source=rss",
+        "title": "「Claudeでログイン」始動 22サービスのプラグインに対応 ログインの手間低減(CNET Japan)",
+        "url": "https://news.yahoo.co.jp/articles/1761f2d4466628557f49b611936e88773691abe0?source=rss",
         "isNew": false
       },
       {
-        "title": "AIで暗号が破られ純資産9割減でもETHは売らない、共同創設者が明言──ヴィタリック・ブテリン(NADA NEWS)",
-        "url": "https://news.yahoo.co.jp/articles/086660149fda150797b56d40f41cfad731e7156b?source=rss",
+        "title": "“長いトンネル”から抜け出しつつあるIntel、来年には新製品を複数投入(AKIBA PC Hotline!)",
+        "url": "https://news.yahoo.co.jp/articles/8aa2d4f8181c623d3e71bc328cddc5db9a56b6e2?source=rss",
         "isNew": false
       },
       {
-        "title": "データセンターの排熱を温水プールに再利用。光熱費が年1700万円も浮く(ギズモード・ジャパン)",
-        "url": "https://news.yahoo.co.jp/articles/99c7514daf83914c09d280d3db72a2b96cb9d100?source=rss",
+        "title": "Windows版「Chrome」の動画エンコードが「Direct3D 12」ベースに、対応形式も拡充(窓の杜)",
+        "url": "https://news.yahoo.co.jp/articles/069aae0b6b465d95b93253d2d20782d87c0e837d?source=rss",
         "isNew": false
       },
       {
-        "title": "タイムズカー679万人漏えい等に行政指導、脆弱性は4年前に把握も対処せず 個情委(ビジネス＋IT)",
-        "url": "https://news.yahoo.co.jp/articles/733fc94be3f7290abf71eadf8d6e41e9427d4f8e?source=rss",
+        "title": "静岡の茶葉が達磨の染料に 渋谷駅でハチ公手ぬぐいも限定販売(FINDERS)",
+        "url": "https://news.yahoo.co.jp/articles/0aa9d6caf85c12be0b65e0d72b18f4a7fbdbe2ef?source=rss",
         "isNew": false
       },
       {
-        "title": "AIが米生産性の伸びを年0.3～1ポイント加速、失業と賃金は影響見えず アンソロピック(ビジネス＋IT)",
-        "url": "https://news.yahoo.co.jp/articles/9bef51fc9ef06c4daa293418d38d7838e2c7aa11?source=rss",
+        "title": "Google、サイバー防御AI「Gemini Titanium」発表 Chromeの脆弱性まで発見(CNET Japan)",
+        "url": "https://news.yahoo.co.jp/articles/8084b0dc773448281c75c2423e2b6f7739adf9d0?source=rss",
         "isNew": false
       }
     ],
@@ -339,43 +339,43 @@
     ],
     "local": [
       {
-        "title": "エスパル仙台地下飲食店街がリニューアル完了 新規2ゾーンに14店(みんなの経済新聞ネットワーク)",
-        "url": "https://news.yahoo.co.jp/articles/ece676f9f20f03938b0f34e0532d2d0f2fadb3a8?source=rss",
+        "title": "除染土、秋田でも再生利用へ 都外では3例目の見通し(福島民友新聞)",
+        "url": "https://news.yahoo.co.jp/articles/61064f06aceef9cef8af6514f85e669f3f579c49?source=rss",
         "isNew": true
       },
       {
-        "title": "JR和歌山駅ビルで「クリスマスナイトマーケット」 屋上活用の一環で(みんなの経済新聞ネットワーク)",
-        "url": "https://news.yahoo.co.jp/articles/770e3f02cd0a9e4faa2952e94996082925e1465d?source=rss",
+        "title": "尾道市の中学校教師（３６）を横領の疑いで逮捕 クラブ活動に使うバスの輸送費約４５万円 取り調べに容疑を認める 広島(テレビ新広島)",
+        "url": "https://news.yahoo.co.jp/articles/b549457a01124b4f2958106ca2da823f05dbd95f?source=rss",
         "isNew": true
       },
       {
-        "title": "酒酔い運転でスピードを出しショベルローダーに“当て逃げ”した疑い 札幌市の56歳の男を逮捕(HTB北海道ニュース)",
-        "url": "https://news.yahoo.co.jp/articles/4cbf92998466c5d8d75a22d3431fe1e4ad2b1597?source=rss",
+        "title": "【不審者】埼玉の集合住宅敷地内で小学男児らにエアガンの弾当てられる 不審者の特徴は不明 県警が注意呼びかけ【防犯情報】(埼玉新聞)",
+        "url": "https://news.yahoo.co.jp/articles/c8acf7e893e3a357213b7dfbd2b49d782cc31230?source=rss",
         "isNew": true
       },
       {
-        "title": "年の瀬を前に大阪府警トップら ミナミの繁華街で防犯意識の向上を呼びかけ(関西テレビ)",
-        "url": "https://news.yahoo.co.jp/articles/021a795da59183292c4a5febaa4219b0ebf8ee01?source=rss",
+        "title": "「酒を飲んでいなかった」追突し立ち去った男 酒酔い運転などの容疑で逮捕も一部否認 札幌市(STVニュース北海道)",
+        "url": "https://news.yahoo.co.jp/articles/17e1994b4d347680220fba54dfc347b2c6da7da7?source=rss",
         "isNew": false
       },
       {
-        "title": "「故人を嘲笑」動画上映が物議 兵庫・斎藤知事「感動した」祝辞の真意は…知事支持の政治団体“党大会”問題 「当時の思いが胸の中に去来して…」記者会見で釈明に追われる(関西テレビ)",
-        "url": "https://news.yahoo.co.jp/articles/a328d80dca4635e8ad58a67bced35d641f943aa2?source=rss",
+        "title": "関東で雪エリア拡大のおそれ、20日（日）夜〜21日（月）未明は平野部でも雪や「雨や雪」か…都心付近も境目に 18日（金）にかけ東北は暴風警戒、西日本は19日（土）警報級大雨のおそれ 3時間ごとの雨雪シミュレーション(NBC長崎放送)",
+        "url": "https://news.yahoo.co.jp/articles/0fb37e4fd811027cb4f5e83dbf6d05bbc6b893e6?source=rss",
         "isNew": false
       },
       {
-        "title": "小豆島に移住して12年、 農業とカフェとゲストハウスの “３足のわらじ”を履いてみて(Webマガジン コロカル)",
-        "url": "https://news.yahoo.co.jp/articles/9654d5e4de1c4016bb6106371103733941d6b13d?source=rss",
+        "title": "中野区役所などで「防災フェアなかの」 AR消火体験など体験通じ防災学ぶ(みんなの経済新聞ネットワーク)",
+        "url": "https://news.yahoo.co.jp/articles/e1a48d2bd3c37e9141f4079a01045d43a5bf1968?source=rss",
         "isNew": false
       },
       {
-        "title": "【今後の雪】東京首都圏含む関東甲信でも週末20日（日）〜21日（月）未明にかけて雪が降るか… 低気圧・前線・強い寒気が影響か 19日（土）は西日本で大雨予想も 気象庁情報/雨・雪・風シミュレーション(ＡＴＶ青森テレビ)",
-        "url": "https://news.yahoo.co.jp/articles/e703f4930566dfcc2eece1312f52af3276519deb?source=rss",
+        "title": "40代の男性宅に侵入した疑いで53歳の無職男を逮捕…男と目が合った男性が悲鳴を上げると逃走…警察はストーカー事案として捜査〈北海道札幌市〉(北海道ニュースUHB)",
+        "url": "https://news.yahoo.co.jp/articles/6902103019daf82498721113257c68add69317af?source=rss",
         "isNew": false
       },
       {
-        "title": "駅前彩るイルミネーション 上田西高校の生徒が飾り付け しなの鉄道線 西上田駅の南口広場【長野・上田市】(テレビ信州)",
-        "url": "https://news.yahoo.co.jp/articles/ad5a0187fd030f38e9a8eae2ec16de82099637bc?source=rss",
+        "title": "【速報】傷害の疑いで陸上自衛隊のOBと現役隊員の計5人を逮捕【“私的訓練”に参加した3等陸尉の男性死亡事件】集団暴行でけがをさせたか(ＳＢＣ信越放送)",
+        "url": "https://news.yahoo.co.jp/articles/a70cbe6e7244f4e0e39a2d1b5ddb66ae3ce40400?source=rss",
         "isNew": false
       }
     ]
