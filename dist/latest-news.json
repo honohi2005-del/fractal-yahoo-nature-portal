@@ -3,13 +3,13 @@
   "feeds": {
     "major": [
       {
-        "title": "関東甲信 朝にかけて積雪に注意",
-        "url": "https://news.yahoo.co.jp/pickup/6607000?source=rss",
+        "title": "関東で積雪 21日朝は路面凍結注意",
+        "url": "https://news.yahoo.co.jp/pickup/6607008?source=rss",
         "isNew": true
       },
       {
-        "title": "消費税減税「評価せず」50% 読売",
-        "url": "https://news.yahoo.co.jp/pickup/6606995?source=rss",
+        "title": "関東で雪 高速・物流などへの影響",
+        "url": "https://news.yahoo.co.jp/pickup/6607014?source=rss",
         "isNew": true
       },
       {
@@ -18,298 +18,313 @@
         "isNew": true
       },
       {
-        "title": "死亡陸尉 主催OBに違約金支払う",
-        "url": "https://news.yahoo.co.jp/pickup/6606990?source=rss",
+        "title": "MUFG 貯蓄預金の受け付け再開へ",
+        "url": "https://news.yahoo.co.jp/pickup/6607007?source=rss",
         "isNew": false
       },
       {
-        "title": "市営住宅火災で9人を搬送 大阪市",
-        "url": "https://news.yahoo.co.jp/pickup/6607005?source=rss",
+        "title": "セブンティーンアイス売上増 なぜ",
+        "url": "https://news.yahoo.co.jp/pickup/6607012?source=rss",
         "isNew": false
       },
       {
-        "title": "キラキラネームで破局 当事者本音",
-        "url": "https://news.yahoo.co.jp/pickup/6606984?source=rss",
+        "title": "朝乃山が関脇に復帰 初場所新番付",
+        "url": "https://news.yahoo.co.jp/pickup/6607010?source=rss",
         "isNew": false
       },
       {
-        "title": "主要なお笑い賞レース 吉本が独占",
-        "url": "https://news.yahoo.co.jp/pickup/6607002?source=rss",
+        "title": "M-1賞金 有馬記念に「ドカンと」",
+        "url": "https://news.yahoo.co.jp/pickup/6607011?source=rss",
         "isNew": false
       },
       {
-        "title": "M-1優勝 豪快キャプテンとは",
-        "url": "https://news.yahoo.co.jp/pickup/6606996?source=rss",
+        "title": "ちゃんぴおんず M-1意地の2本目",
+        "url": "https://news.yahoo.co.jp/pickup/6607006?source=rss",
         "isNew": false
       }
     ],
     "economy": [
       {
-        "title": "鉄道と新ラグビーチームの「意外な共通点」 JR東日本グリーンウォリアーズ東葛、選手の「勤務先」は？(東洋経済オンライン)",
-        "url": "https://news.yahoo.co.jp/articles/5de0e3e981b6854070d50d239f0cb1320af173a7?source=rss",
+        "title": "老後に「もう遅い」と後悔する人が、見落としている大切なこと(ダイヤモンド・オンライン)",
+        "url": "https://news.yahoo.co.jp/articles/41a4e5c71a1fa40f30461311d4e320640794a577?source=rss",
         "isNew": true
       },
       {
-        "title": "「カネを返す人はいません」壮絶なクーデター後に破産した脱毛大手・ミュゼプラチナム！船井電機をも喰い尽くした“連鎖破産”の真相(ダイヤモンド・オンライン)",
-        "url": "https://news.yahoo.co.jp/articles/265460f07626a6d370a9eb9780958e0f1449fbbb?source=rss",
+        "title": "上場株式の相続税評価、亡くなった日が土日や祝日で最終価格がないときはどの株価を使う？前後で最も近い日の最終価格として扱う(LIMO)",
+        "url": "https://news.yahoo.co.jp/articles/0e5b2f0427bcd433a0707819119f7222c17a4701?source=rss",
         "isNew": true
       },
       {
-        "title": "【日下部保雄の悠悠閑閑】スズキのe SKY(Car Watch)",
-        "url": "https://news.yahoo.co.jp/articles/ed221febaaaa262878c1587b367489d3d53e2aad?source=rss",
+        "title": "人に迷惑をかけずに生きてきた人が、老後に直面する現実(ダイヤモンド・オンライン)",
+        "url": "https://news.yahoo.co.jp/articles/964d9f4de75745369dd487f941be63183d278ecb?source=rss",
         "isNew": true
       },
       {
-        "title": "ANA、新個室ビジネス「THE Room FX」就航情報で謝罪 海外向けサイトに誤掲載(Aviation Wire)",
-        "url": "https://news.yahoo.co.jp/articles/f47acd48b17d2ee608673f82fbd36bee1029fac1?source=rss",
+        "title": "「東京が最も渋滞する日」まもなく――首都高と一般道「年末年始の最混雑期」に突入 車利用をやめたほうがいい？(乗りものニュース)",
+        "url": "https://news.yahoo.co.jp/articles/f7d30a0654e90db2b27e373c21fbbd4ffa271b4b?source=rss",
         "isNew": false
       },
       {
-        "title": "【2027年4月1日から】愛知県半田市の住民票の写し、コンビニ交付は100円から200円、窓口は200円から300円に。戸籍謄本は据え置き(LIMO)",
-        "url": "https://news.yahoo.co.jp/articles/cca414e29a30308f1858f6efc72b385316e7057f?source=rss",
+        "title": "【イベント告知】5月はSSTR、10月は日本三霊山ラリー！ JRFが2027年のツーリングラリー年間スケジュールを発表(Webikeプラス)",
+        "url": "https://news.yahoo.co.jp/articles/55acae11fb06739c5e99fb74b47687576c5aaba6?source=rss",
         "isNew": false
       },
       {
-        "title": "小さくてもやっぱりベンツだ！ 525万円から買える「Aクラス」と「Bクラス」の実力とは(ベストカーWeb)",
-        "url": "https://news.yahoo.co.jp/articles/8a537a7fed3b5a1839973c286ef9685ff8a28ab8?source=rss",
+        "title": "ルノー新型「クリオ ラリー5」フランスで発表！ 190馬力の1.3リッターターボ搭載で約900万円(くるまのニュース)",
+        "url": "https://news.yahoo.co.jp/articles/b030294e2ebf7c857d6cae9c1f8a9dc00110c906?source=rss",
         "isNew": false
       },
       {
-        "title": "「生活費が足りない...」生活福祉資金の総合支援資金とは？連帯保証人なしは年1.5％。60万円を10年で返すと利子は約4万6500円(LIMO)",
-        "url": "https://news.yahoo.co.jp/articles/0ba57319b6c287b0d85c17f3f79216d134293de2?source=rss",
+        "title": "「新世代セダンらしいスタイル」クーペライクなショートデッキのフォルムが独特な、レクサスのアッパーミドルセダン「ES」(Webモーターマガジン)",
+        "url": "https://news.yahoo.co.jp/articles/3ea0d40c4bc58b0229b40440128ab21477703d72?source=rss",
         "isNew": false
       },
       {
-        "title": "東京から新幹線で70分 氷点下の軽井沢で“湯気と竹灯籠”の幻想空間へ！ 星野温泉 トンボの湯が12月28日から「トンボの湯あかり」開催(VAGUE)",
-        "url": "https://news.yahoo.co.jp/articles/b2d7f829296d2f0adfa5511383ae1a7e74349939?source=rss",
+        "title": "「やば⋯」ガンダムSEEDとコラボしたバイクが中国で登場！ カラーリングとデザインでひと目でわかるほどクオリティがスゴい⋯。ホンダ「NS125FX 自由高达联名限量版」(webオートバイ)",
+        "url": "https://news.yahoo.co.jp/articles/0a7273edab615aa2afa7390cd57089b31446b991?source=rss",
         "isNew": false
       }
     ],
     "entertainment": [
       {
-        "title": "【郷ひろみ】71歳とは思えない爽やかさ！愛犬との“笑顔”ショットにファンほっこり「カメラ目線ですね」「私服も素敵です」(LIMO)",
-        "url": "https://news.yahoo.co.jp/articles/ba24706a560d274af79040863a93e783ba7aeadf?source=rss",
+        "title": "YOSHIKI「東京ドームへ直行！」超人気K-POPアーティストとの2Sに「日韓のレジェンド」の声(スポニチアネックス)",
+        "url": "https://news.yahoo.co.jp/articles/82a1d9caebb4910b23f3f15074469c2d5419f748?source=rss",
         "isNew": true
       },
       {
-        "title": "大江千里×藤井隆がポップスユニット「大江三千里」を結成！ 来年1月13日にデビューシングル「大人POP」を配信(中日スポーツ)",
-        "url": "https://news.yahoo.co.jp/articles/5e247878c63bf925a2afe1867475a0edb8265521?source=rss",
+        "title": "「ナイトスクープ」体当たり調査で衝撃の姿に 麒麟・田村裕「ど真ん中からいきよるなあ」「明日ＮＧＫやで」(スポーツ報知)",
+        "url": "https://news.yahoo.co.jp/articles/b356887e60b3e9f30fc1608351cd822bbe7198ed?source=rss",
         "isNew": true
       },
       {
-        "title": "大橋和也、チンタイガーに即席”ダンス教室”開校？「CHINTAI」新CMが2027年1月4日から放映(中日スポーツ)",
-        "url": "https://news.yahoo.co.jp/articles/6aedfb83ebeab8ca680f76ee7568956d628b4ef5?source=rss",
+        "title": "豪快キャプテン、『M-1』翌朝…朝の情報番組に生出演 優勝後の一夜明かす(オリコン)",
+        "url": "https://news.yahoo.co.jp/articles/b15f951909797b21f41f77de16e34698b1052235?source=rss",
         "isNew": true
       },
       {
-        "title": "大江千里と藤井隆のユニット「大江三千里」デビュー、シングル＆アルバム発表(お笑いナタリー)",
-        "url": "https://news.yahoo.co.jp/articles/0d61a9824745b6ceddaad04703e03bf1d5e0a0c7?source=rss",
+        "title": "「今年の推しはどれも汗くさく、肉肉しかった」坂口孝則の私的ヒットコンテンツ(週プレNEWS)",
+        "url": "https://news.yahoo.co.jp/articles/df2a7f578255b6175e1a5e3daefa1523cafb366e?source=rss",
         "isNew": false
       },
       {
-        "title": "大江千里と藤井隆のユニット「大江三千里」デビュー、「１２３４」の続編「５６７８」発売(音楽ナタリー)",
-        "url": "https://news.yahoo.co.jp/articles/0894413ef1cc902bbf13b7b5c6aa25f358e7828b?source=rss",
+        "title": "村重杏奈 「はしゃぎました(照)」「頼れる先輩兼姉貴」人気芸人妻と2ショットに「美人サンタ」の声(スポニチアネックス)",
+        "url": "https://news.yahoo.co.jp/articles/3cd8fe5886b8382ea3e7ca95610763e1992b0eed?source=rss",
         "isNew": false
       },
       {
-        "title": "「救命病棟24時」江口洋介＆松嶋菜々子が撮了、ユニフォームと同じカラーの花束抱え笑顔(映画ナタリー)",
-        "url": "https://news.yahoo.co.jp/articles/93ebfcf03f46037cc7ac37e7afe43e46b0a6f3a7?source=rss",
+        "title": "日韓レジェンドに騒然！ＹＯＳＨＩＫＩがＬＡ→東京ドーム直行した大物アーティスト「全員かっこよすぎ」(スポーツ報知)",
+        "url": "https://news.yahoo.co.jp/articles/1b31f9358fe5581db6c4478b4ef1e8f3d60c5d85?source=rss",
         "isNew": false
       },
       {
-        "title": "片岡凜 「国民クイズ」は「コミカルとシリアスが共存して、ぶっ飛んだ作品」注目は説得力のある目の演技(スポーツ報知)",
-        "url": "https://news.yahoo.co.jp/articles/0bb4cf380701e9b0a04726e8715afc08128ddf3c?source=rss",
+        "title": "56歳 工藤静香 スタイル抜群…スリット入りのタイトドレス姿にファン歓喜「最高です」「スレンダーなドレスもよく似合ってますなぁ」(LIMO)",
+        "url": "https://news.yahoo.co.jp/articles/21dd42be51106b12e100d358db642cbb7deab2e9?source=rss",
         "isNew": false
       },
       {
-        "title": "なにわ男子・大橋和也「バス・トイレ別で…」賃貸探しの強いこだわり…「ＣＨＩＮＴＡＩ」新ＣＭ(スポーツ報知)",
-        "url": "https://news.yahoo.co.jp/articles/3771528f24b664c9c5f4a021121d701181e869e3?source=rss",
+        "title": "ちとせよしの、アイドルグループ卒業後も精力的な活動に意欲「違う忙しさを見つけたい」(WEBザテレビジョン)",
+        "url": "https://news.yahoo.co.jp/articles/2b641fffce5abcc9376e83aaeed264dc4547c471?source=rss",
         "isNew": false
       }
     ],
     "sports": [
       {
-        "title": "【芦屋ボート ルーキーシリーズ第25戦 4日目】12Rは常住蓮 自在に攻略する(スポニチアネックス)",
-        "url": "https://news.yahoo.co.jp/articles/595201d485ef69a9c93af774f79f7d4789602a85?source=rss",
+        "title": "絶えず要求を突きつけるハミルトンと、甘やかされすぎたルクレール。退任バスールが抱えた苛立ち／F1チーム代表の現場事情(オートスポーツweb)",
+        "url": "https://news.yahoo.co.jp/articles/a8f33c3d9b35bdc41f07709287729aa9da025a03?source=rss",
         "isNew": true
       },
       {
-        "title": "【熊本競輪 岡崎兼治コラム「打鐘日記」】11Rは山崎歩夢 当地初登場 競輪祭の悔しさ晴らす(スポニチアネックス)",
-        "url": "https://news.yahoo.co.jp/articles/b83cf4abe69fbc944d2b662ee18bd468e81f8199?source=rss",
+        "title": "【競走伝】「時代を間違えた」勝利目前の大逃げ馬を差し切った「絶対王者」オジュウチョウサン １７年中山大障害(馬トク報知)",
+        "url": "https://news.yahoo.co.jp/articles/0a6f0b91a9ab409f5c3283010104f46d716c91a6?source=rss",
         "isNew": true
       },
       {
-        "title": "「綺麗すぎない？」日本空手女子がNY夜景をバックに発信した“ドアップ自撮り”が反響！「美人さん」「大人の女性」(THE DIGEST)",
-        "url": "https://news.yahoo.co.jp/articles/7670f33af1b2990aa4a9d79d3cb32de20608364e?source=rss",
+        "title": "フランス杯でリヨン中村敬斗とリール上田綺世がゴール モナコ南野拓実も含めて32強入り(スポニチアネックス)",
+        "url": "https://news.yahoo.co.jp/articles/4ff375aaad5da0c8478b974710e8a0cce9686a7e?source=rss",
         "isNew": true
       },
       {
-        "title": "「素敵すぎて叫びました！」フィギュア界に舞い込んだ“初挑戦”が話題「超絶かっこいい」 高橋大輔が添えた1枚(THE ANSWER)",
-        "url": "https://news.yahoo.co.jp/articles/5f53b2066962276ec1b7997552651bc4239b7507?source=rss",
+        "title": "週末競馬で衝撃「直線泣きそうになった」 クラシック三冠皆勤→16連敗中も“砂転向”で圧勝「手応え違う」(THE ANSWER)",
+        "url": "https://news.yahoo.co.jp/articles/fe68e40ef0efb71740c57fd590cda1720e31227e?source=rss",
         "isNew": false
       },
       {
-        "title": "バイエルンがリヴァプールの18歳FWエングモアの獲得を検討か…すでに個人合意済みとも ｜ ブンデスリーガ(DAZN News)",
-        "url": "https://news.yahoo.co.jp/articles/7b8968f86a4fa96fb6900b87496dda5956d24bfd?source=rss",
+        "title": "ニューヨークが逆転で決勝進出 笹生優花所属のアトランタは敗退／WTGL(ゴルフダイジェスト・オンライン（GDO）)",
+        "url": "https://news.yahoo.co.jp/articles/d96fe20df59c8c371e17803808aeadf9b3846410?source=rss",
         "isNew": false
       },
       {
-        "title": "「以前はビキニで人前に立つことには抵抗があった」23歳がボディコンテスト日本大会で2冠(FITNESS LOVE)",
-        "url": "https://news.yahoo.co.jp/articles/ea0e80e92f41b8c1b24d65cf4acef3c37a75988e?source=rss",
+        "title": "駒大1年生が箱根1区を希望する意外な理由 「警視庁の…」明かした“縁”…夢は「先導してもらって」――駒大・土間董哉(THE ANSWER)",
+        "url": "https://news.yahoo.co.jp/articles/4e557d0a475c9d0de28a76ef91c6e4c8c817752c?source=rss",
         "isNew": false
       },
       {
-        "title": "「いつからこんなに色気が？」元フィギュア女王が披露したイメージ激変の“アダルトなキャスター”姿に絶賛の声！「テレビ映えするよ」「気品と知性に溢れる」(THE DIGEST)",
-        "url": "https://news.yahoo.co.jp/articles/7059d6610ad06bb042f523be58949e1ed147fb93?source=rss",
+        "title": "【NBA】「ただしい八村の使い方」 八村塁、ヨキッチ＆マレーとの連係から3Pさく裂で「ナゲッツの方が合ってそう」(スポーティングニュース日本版)",
+        "url": "https://news.yahoo.co.jp/articles/2b526944b25b3c54ad288a76118ba1faf3ba87c8?source=rss",
         "isNew": false
       },
       {
-        "title": "日本代表が欧州でゴールラッシュ 上田綺世、中村敬斗、鈴木唯人…後藤啓介が後半ATに劇的弾(FOOTBALL ZONE)",
-        "url": "https://news.yahoo.co.jp/articles/7a53f2ea64691199e7b3326230b05ad2328cdfe3?source=rss",
+        "title": "最下位に沈むマン・U。主将ブルーノ・フェルナンデス「降格はしない。確信している」(GOAL)",
+        "url": "https://news.yahoo.co.jp/articles/b224988ffe96f652b258962251601cdbd06d1eb0?source=rss",
         "isNew": false
       }
     ],
     "domestic": [
       {
-        "title": "関東で警報級大雪 “家ごもり”「町中華」出前殺到 都心積雪か22年前の悪夢再び？(テレビ朝日系（ANN）)",
-        "url": "https://news.yahoo.co.jp/articles/a683459e7363afee801e0432ced671b913b15887?source=rss",
+        "title": "【速報】山陽新幹線の小倉ー博多駅間で運転見合わせ 運転再開は午前9時以降見込む(京都新聞)",
+        "url": "https://news.yahoo.co.jp/articles/d9eca5f4aa3619cc0654d24d44beb0b8a238e731?source=rss",
         "isNew": true
       },
       {
-        "title": "旭区の市営集合住宅で火災 火元の一室が全焼 9人搬送も命に別条なし(産経新聞)",
-        "url": "https://news.yahoo.co.jp/articles/bd20c7acb5bd8f9cafb89d1e2ea456b87d2a7617?source=rss",
+        "title": "栃木市で住宅火災、焼け跡から2遺体発見(共同通信)",
+        "url": "https://news.yahoo.co.jp/articles/55f3212288b60ff981d6781a017091dfa97026c3?source=rss",
         "isNew": true
       },
       {
-        "title": "乗用車が歩道に乗り上げ3人はねる 対向右折車を避けようとしたか 埼玉・越谷市(テレビ朝日系（ANN）)",
-        "url": "https://news.yahoo.co.jp/articles/47f1910bb58b8b6717f9cad37186449563c2652a?source=rss",
+        "title": "【動画】21日の天気 - 関東は昼頃まで雪の降る所も ピーク過ぎるもしつこく雪雲や雨雲残る（21日7時更新）(ウェザーマップ)",
+        "url": "https://news.yahoo.co.jp/articles/fb6ad18c2fd9f15f6e8cb625c577553bb1df93c8?source=rss",
         "isNew": true
       },
       {
-        "title": "関東など東日本で初雪ラッシュ 21日未明にかけ大雪ピーク 都区部などでも積雪か(テレビ朝日系（ANN）)",
-        "url": "https://news.yahoo.co.jp/articles/1e3fcd0de998cb8561bb5b41c7df9938b834fdb5?source=rss",
+        "title": "大変だったこと、うれしかったこと 農家に聞いた「あなたの今年一番」(日本農業新聞)",
+        "url": "https://news.yahoo.co.jp/articles/b6a5ccc269e77548b7c7043b021fb55f6bdadab3?source=rss",
         "isNew": false
       },
       {
-        "title": "雪の影響 高速道路で予防的通行止め 鉄道・空の便にも可能性(テレビ朝日系（ANN）)",
-        "url": "https://news.yahoo.co.jp/articles/0342d1290802650b39c74c5cf88c0d04a7a93ffa?source=rss",
+        "title": "20代の若者に広がる「虚弱」の実態 両腕が真上に上げられない大学生も…専門家が指摘する「小学校低学年の経験」との相関性(AERA DIGITAL)",
+        "url": "https://news.yahoo.co.jp/articles/3a1f09337af8cafb3ac844dcb22cbdf386e1f6b6?source=rss",
         "isNew": false
       },
       {
-        "title": "紀子さま、“地震メカニズム”の特別展をご覧 佳子さまは全日本テニスの決勝観戦(テレビ朝日系（ANN）)",
-        "url": "https://news.yahoo.co.jp/articles/9d9e4850249893af3651325f093608b87a7fe90f?source=rss",
+        "title": "「解体」中道改革連合が5億8470万円おかわり...12月も政党交付金 来年の受け取り「合理性ある」との議員も(J-CASTニュース)",
+        "url": "https://news.yahoo.co.jp/articles/b41abb6d4000388c291d434bf2e040f8c03d17c3?source=rss",
         "isNew": false
       },
       {
-        "title": "高校生が検察官の仕事を体験 暴行事件を題材に起訴すべきかどうか真剣議論(テレビ朝日系（ANN）)",
-        "url": "https://news.yahoo.co.jp/articles/0c26a0bba51b2b3e7d6f7a9bb3e8598cf3f4eaa9?source=rss",
+        "title": "【速報】【大雪】中央道や圏央道の予防的通行止め、きょう21日昼前までに解除見通し 東京などの区間(京都新聞)",
+        "url": "https://news.yahoo.co.jp/articles/f4b47f949ff17e037d0f9d620971bad105ba7de7?source=rss",
         "isNew": false
       },
       {
-        "title": "京浜東北根岸線で人身事故 運転再開(レスキューナウニュース)",
-        "url": "https://news.yahoo.co.jp/articles/c4960de868cc43af99a417c6140fb23d2d2103f9?source=rss",
+        "title": "｢姉さん｣が｢お前｣に変わった…夫の遺骨を山に撒いた妻を｢鬼｣と罵った義弟が十数年後の法事で漏らした一言(プレジデントオンライン)",
+        "url": "https://news.yahoo.co.jp/articles/fe9fc087cd023c16201844ff3340c6f56e1c3529?source=rss",
         "isNew": false
       }
     ],
     "world": [
       {
-        "title": "イランで乗用車爆発 テロで捜査 弾道ミサイル研究・開発拠点の街で科学者が標的か(テレビ朝日系（ANN）)",
-        "url": "https://news.yahoo.co.jp/articles/690bf9a9c1c9e16bfc404047d3909b59fbe9b188?source=rss",
+        "title": "金正恩委員長、党中央委員会全員会議で党規律を強調…核態勢強化「追加措置」に注目(中央日報日本語版)",
+        "url": "https://news.yahoo.co.jp/articles/01e3b968cbead4ee436563c116a934f364aeceb7?source=rss",
         "isNew": true
       },
       {
-        "title": "イラン科学者を殺害か 首都近郊で車爆発(共同通信)",
-        "url": "https://news.yahoo.co.jp/articles/955141988e6500c956d1bd46b71f8e3780d634a6?source=rss",
+        "title": "「月給2500ドル、建設現場の仕事」と言われたのに…ロシア軍に戦場へ送り込まれた東南アジアの人々(中央日報日本語版)",
+        "url": "https://news.yahoo.co.jp/articles/75dfd3f093374b69768636446dd862bbcbd3ea02?source=rss",
         "isNew": true
       },
       {
-        "title": "今日の歴史（12月21日）(聯合ニュース)",
-        "url": "https://news.yahoo.co.jp/articles/4fc1b64421253f3fd8f3bd22828cb833f0fb8a5f?source=rss",
+        "title": "「大法院長弾劾が成長痛？ 民主主義の自傷行為」 韓国の大学、23日に国会まで行進（2）(中央日報日本語版)",
+        "url": "https://news.yahoo.co.jp/articles/938c636eaa4ad4e64830191f28015eff4425db6d?source=rss",
         "isNew": true
       },
       {
-        "title": "イラン首都近郊で爆発、科学者を殺害か(共同通信)",
-        "url": "https://news.yahoo.co.jp/articles/7dac8b0223d771921dd35a2e6e9be8f38d658e84?source=rss",
+        "title": "「大法院長弾劾が成長痛？ 民主主義の自傷行為」 韓国の大学、23日に国会まで行進（1）(中央日報日本語版)",
+        "url": "https://news.yahoo.co.jp/articles/247e4e5c3daa036689b4d4403c1750879b3d0591?source=rss",
         "isNew": false
       },
       {
-        "title": "クリミア橋をミサイル攻撃とウクライナ軍(共同通信)",
-        "url": "https://news.yahoo.co.jp/articles/9d1d4e04d0281632bc726fd8a100e2c4bad5c6d9?source=rss",
+        "title": "原潜・戦作権「加速」で一致も…トランプ大統領、貿易赤字の新たな請求書(ハンギョレ新聞)",
+        "url": "https://news.yahoo.co.jp/articles/5a1f77303e50db2534f75931329f48b97b8514af?source=rss",
         "isNew": false
       },
       {
-        "title": "セルビアの爆薬工場爆発 米情報機関がロシアの関与と分析 NYT報道(テレビ朝日系（ANN）)",
-        "url": "https://news.yahoo.co.jp/articles/4a85af073d0285caa271a095d71295c0dd64bda9?source=rss",
+        "title": "李大統領 米・ペルー歴訪終え帰国＝国内の政治・社会問題山積(聯合ニュース)",
+        "url": "https://news.yahoo.co.jp/articles/f65e71775e33fca0507ce653cc1359bce91a7ab4?source=rss",
         "isNew": false
       },
       {
-        "title": "排水口に頭を突っ込んだ体長4メートルの巨大ヘビが抜けなくなる...救助隊員らが用いた意外な「秘密兵器」とは(ニューズウィーク日本版)",
-        "url": "https://news.yahoo.co.jp/articles/e4fae6cd7e3d0f97c163293444b0d6d3d643e151?source=rss",
+        "title": "クリスマスの書き入れ時襲ったフランスのデモ…商店「売り上げ40％急減」(中央日報日本語版)",
+        "url": "https://news.yahoo.co.jp/articles/c266d66bac11cfebcd0f73f3107e326ebad35dbe?source=rss",
         "isNew": false
       },
       {
-        "title": "「性犯罪を生み出している！」 若い女性の大胆な服装に怒り、非常停止ボタンを…電車内で撮影された「身勝手な行動」に批判殺到（海外）(ニューズウィーク日本版)",
-        "url": "https://news.yahoo.co.jp/articles/ce7354c381d5e16d64880e9cba9df00a3a2a8b27?source=rss",
+        "title": "トランプ氏、親しい仲間との交流に使うバーで李大統領と対話…「この人」と呼ぶ場面も(中央日報日本語版)",
+        "url": "https://news.yahoo.co.jp/articles/d4e75ac783d01cdf1afaa1ab527284708d4ef8c4?source=rss",
         "isNew": false
       }
     ],
     "it": [
       {
-        "title": "HPEのサーバ管理機能iLO 7に13件の脆弱性 認証回避や連鎖によるコード実行のおそれ(ビジネス＋IT)",
-        "url": "https://news.yahoo.co.jp/articles/fa0e2caeac9b0afb023b204aa9ced566c0572cbc?source=rss",
+        "title": "ビットコインの耐量子移行、利用者の選択と安全性で意見分かれる(NADA NEWS)",
+        "url": "https://news.yahoo.co.jp/articles/e80d94a08a681aa3fb0b36766c9ab48e8a40f491?source=rss",
         "isNew": true
       },
       {
-        "title": "Intel Arc G3搭載の8インチゲーミングPC「Predator Atlas 8」が登場(AKIBA PC Hotline!)",
-        "url": "https://news.yahoo.co.jp/articles/ff1da0604882cf963122fa939f459c420838401f?source=rss",
+        "title": "Xのタイムラインから「表示回数」が消えた--いずれリポスト数も？「重視すべきは投稿の質だけ」とマスク氏(CNET Japan)",
+        "url": "https://news.yahoo.co.jp/articles/564786891a83f00006a449a25bbe20de95b2f6bf?source=rss",
         "isNew": true
       },
       {
-        "title": "豪内務省がサイバー事案に対応、一部のフォームとポータルを停止 豪州の被害60組織超(ビジネス＋IT)",
-        "url": "https://news.yahoo.co.jp/articles/fb1e43781865484bba4efe9573f40b77f510ca93?source=rss",
+        "title": "Google DeepMindの研究者、「AI版チェルノブイリ」に懸念示し退職。開発ペースの調整必要と訴える(テクノエッジ)",
+        "url": "https://news.yahoo.co.jp/articles/76d609e22fd86759e47e359ea0ecff289c592fb5?source=rss",
         "isNew": true
       },
       {
-        "title": "お名前.com、停止7日で全面再開 OS再構築、12日6時以降の更新は反映されない場合も(ビジネス＋IT)",
-        "url": "https://news.yahoo.co.jp/articles/ee88caaccf17b5b0d58dd25d02bf49dacc2e630c?source=rss",
+        "title": "エレコムの半個体モバイルバッテリー。買い換え時期をランプでお知らせ(ギズモード・ジャパン)",
+        "url": "https://news.yahoo.co.jp/articles/567836502495fcc6fae74ce45308ea2f3f22e24e?source=rss",
         "isNew": false
       },
       {
-        "title": "エンに不正アクセス、15年前の求職者情報も流出か 検証や開発に使ったデータが残存(CNET Japan)",
-        "url": "https://news.yahoo.co.jp/articles/60e0c7392265a6698905c3e997ebf600a6f8fb1e?source=rss",
+        "title": "AirPods Pro 3が売れてる 完全ワイヤレスイヤホン人気ランキングTOP10 2026/12/21(BCN)",
+        "url": "https://news.yahoo.co.jp/articles/918681660b41241c2dc477ca161d8e02d7d0c4ac?source=rss",
         "isNew": false
       },
       {
-        "title": "「こたつ」と「ホットカーペット」どっちの方がお得？ 家電の専門家が使い方別に“電気代”を徹底比較！(All About)",
-        "url": "https://news.yahoo.co.jp/articles/443c04c0fc537c6522afc0c550a324b1b1fc1aef?source=rss",
+        "title": "Amazon、ふるさと納税開始2年の実績と新機能を公開――通常商品の詳細ページから寄付可能に、日用品のランクインも加速(ネットショップ担当者フォーラム)",
+        "url": "https://news.yahoo.co.jp/articles/13fa8e2a819d2047771b09858de8f5890c82f5c1?source=rss",
         "isNew": false
       },
       {
-        "title": "ZIPAIR、チャット利用者の情報約9万7000件が流出 氏名、メールアドレス、予約番号(CNET Japan)",
-        "url": "https://news.yahoo.co.jp/articles/1db036bddcc3f584b66874e80619feffbed6ea48?source=rss",
+        "title": "ホワイトのゲーミングノート+周辺機器が揃う「MSI Crosshair A16 HX」“MLG Edition”が販売中(AKIBA PC Hotline!)",
+        "url": "https://news.yahoo.co.jp/articles/d8e48991722ed587efa511542ecf6fea7ff1fcb4?source=rss",
         "isNew": false
       },
       {
-        "title": "AIは空気が読めない？ 食事会の幹事を任せたら……元恋人もいるチャットに「今回は彼抜きで」 米社が実験(CNET Japan)",
-        "url": "https://news.yahoo.co.jp/articles/379eddb2f23b7ec54ecdea0fc3be2077dd20746d?source=rss",
+        "title": "NTT、波長帯域の拡張により既設光ファイバー網の伝送容量を約5倍に拡大する技術を実証(INTERNET Watch)",
+        "url": "https://news.yahoo.co.jp/articles/3ae8666601da23ca06caf893b80d1d34b0bed799?source=rss",
         "isNew": false
       }
     ],
     "science": [
       {
+        "title": "SDMで何が身につくのか 教員・修了生・現役生が語る学びの実際(FINDERS)",
+        "url": "https://news.yahoo.co.jp/articles/58ab99dd84daf9c846e16d038254298f71fd796b?source=rss",
+        "isNew": true
+      },
+      {
+        "title": "虫の死骸が水面びっしり ノリの陸上養殖、福岡の研究拠点で長引いた「戦い」(西日本新聞me)",
+        "url": "https://news.yahoo.co.jp/articles/464fa23b212fd5da148df912bfe1bfca079ab76e?source=rss",
+        "isNew": true
+      },
+      {
+        "title": "ロケットラボ、衛星通信大手イリジウムの買収を完了(sorae 宇宙へのポータルサイト)",
+        "url": "https://news.yahoo.co.jp/articles/17c166417a98d8e1054c9a30431e788c5d17f338?source=rss",
+        "isNew": true
+      },
+      {
         "title": "めまい・ふらつきは睡眠薬が原因？ 種類別の副作用・依存性と減らし方【精神科医解説】(メディカルドック)",
         "url": "https://news.yahoo.co.jp/articles/cfa3cf2a07454fb8f42d57a3348144e6fb329869?source=rss",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "ダークマターを欠いた銀河の列で“例外”を発見 「LEDA 4014647」は衝突の生き残りか？(sorae 宇宙へのポータルサイト)",
         "url": "https://news.yahoo.co.jp/articles/5c0bbfa7315ac61c6cd071db93d49c3f1d23bc50?source=rss",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "今年の災害を振り返りながら読む 防災関連の本を読んで来年を考える その2【暮らしの防災】(メ〜テレ（名古屋テレビ）)",
         "url": "https://news.yahoo.co.jp/articles/77eaa51446a1aade71573ad85c40bc115dcb3644?source=rss",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "さらば地球、いざ火星へ 探査機「ESCAPADE」が捉えた青い故郷(sorae 宇宙へのポータルサイト)",
@@ -320,62 +335,47 @@
         "title": "【闘病】「まさか自分が！」 不正出血を更年期のせいだと思い込み…『子宮体がん』と診断されるまで(メディカルドック)",
         "url": "https://news.yahoo.co.jp/articles/d8e21a38afe2748ad1f2ed215084cb6dc1951464?source=rss",
         "isNew": false
-      },
-      {
-        "title": "サンタクロースの最高速度はマッハ11.2、トナカイ1頭で58万5000馬力。ソリに相乗りできるサイトが登場(ギズモード・ジャパン)",
-        "url": "https://news.yahoo.co.jp/articles/771814a197c7b0a15254572f5645c0609ec48d55?source=rss",
-        "isNew": false
-      },
-      {
-        "title": "オスは2週間で全滅、死ぬまで交尾を繰り返す有袋類「アンテキヌス」の生存戦略(Forbes JAPAN)",
-        "url": "https://news.yahoo.co.jp/articles/33fff03512736509862c805dbd02283f069a95ef?source=rss",
-        "isNew": false
-      },
-      {
-        "title": "母体ストレスから胎児守る仕組み、京都府立医大学などが仕組み解明 発育リスク回避に応用期待(京都新聞)",
-        "url": "https://news.yahoo.co.jp/articles/6f5a1725e01f3a2b6a6a80652709352e55874829?source=rss",
-        "isNew": false
       }
     ],
     "local": [
       {
-        "title": "なぜ増えた? 街で見かける「24時間 無料の古紙回収ステーション」ガッチリ儲からなくても増え続ける舞台裏 ＜2026年注目の記事＞(RKK熊本放送)",
-        "url": "https://news.yahoo.co.jp/articles/22e9e9e1f8e459a340617431753770d957038de7?source=rss",
+        "title": "【速報】山陽新幹線 小倉駅～博多駅間で運転見合わせ 信号トラブルの影響 再開は午前9時以降(関西テレビ)",
+        "url": "https://news.yahoo.co.jp/articles/0aa3af5cdec5c4c4f8ecb91ab16a8609891b21d0?source=rss",
         "isNew": true
       },
       {
-        "title": "【地震】宮城県内で震度1 宮城県北部を震源とする最大震度1の地震が発生 津波の心配なし(khb東日本放送)",
-        "url": "https://news.yahoo.co.jp/articles/f3b9518f2283134c43562c9e6a494473f7746929?source=rss",
+        "title": "【自動車盗】埼玉の駐車場からSUVが消える 周辺に学校、医療機関、飲食店 県警が注意呼びかけ【防犯情報】(埼玉新聞)",
+        "url": "https://news.yahoo.co.jp/articles/1519e463d26c7c3d5928d2633f0900204bf599f2?source=rss",
         "isNew": true
       },
       {
-        "title": "火災現場から2人の遺体 山形市肴町の住宅火災は鎮火…しかし世帯主の男性と家族1人と連絡取れず（山形）(テレビユー山形)",
-        "url": "https://news.yahoo.co.jp/articles/e3723d7d93f83a102d98cf104fb94622986b9de3?source=rss",
+        "title": "【速報】山陽新幹線 博多駅〜小倉駅 始発から運転見合わせ 信号設備保守作業のため(RKB毎日放送)",
+        "url": "https://news.yahoo.co.jp/articles/fa00fe1ef0e83c5cfdb01c7df0fc1dd2cec2a3cf?source=rss",
         "isNew": true
       },
       {
-        "title": "山形市肴町の住宅火災 現場から2人の遺体みつかる この家に住む女性と息子か…住人とは未だ連絡が取れず(テレビユー山形)",
-        "url": "https://news.yahoo.co.jp/articles/1d42c8c16527b4cbade0986b5baaf04f221d5191?source=rss",
+        "title": "カピバラ、ゆず湯でうっとり 入浴する姿「見られたらラッキー」 福井市(福井新聞ＯＮＬＩＮＥ)",
+        "url": "https://news.yahoo.co.jp/articles/94116e3e1898ea2f99edf70a8a9ab979f050e892?source=rss",
         "isNew": false
       },
       {
-        "title": "東山動植物園 コビトカバの赤ちゃん愛称は「にくまる」に(中京テレビＮＥＷＳ)",
-        "url": "https://news.yahoo.co.jp/articles/1320ef462723cd7ba4ede08343d8163fc65fbd15?source=rss",
+        "title": "朝乃山 関脇に復帰 32場所ぶり 来月の大相撲初場所で(北日本放送)",
+        "url": "https://news.yahoo.co.jp/articles/e3ac166c1314724a40133188fbd7278e20c08d7b?source=rss",
         "isNew": false
       },
       {
-        "title": "川根本町で車が衝突する事故 軽乗用車運転の男性が重体=静岡県警(静岡放送（SBS）)",
-        "url": "https://news.yahoo.co.jp/articles/2fd5850610fabb433844d476e66634b6b46f2c39?source=rss",
+        "title": "北風ビューッ 沖縄各地で今季最低気温 国頭村奥で14.2度、観測22地点中9地点で記録(沖縄タイムス)",
+        "url": "https://news.yahoo.co.jp/articles/3c741c0e4de1c7c78eeb0a90fd3c094cd789cd08?source=rss",
         "isNew": false
       },
       {
-        "title": "「段ボール箱に現金を入れて送って」息子名乗る人物からの電話で1100万円だまし取られる オレオレ詐欺被害=静岡・浜松市(静岡放送（SBS）)",
-        "url": "https://news.yahoo.co.jp/articles/dd53ad63ae345380b387963bf55855c805e6ab2d?source=rss",
+        "title": "青梅法人会が経営者向け融資セミナー 金利上昇時代の資金調達を解説(みんなの経済新聞ネットワーク)",
+        "url": "https://news.yahoo.co.jp/articles/39c429d5ed4123136c9afef03044e11e4e678d38?source=rss",
         "isNew": false
       },
       {
-        "title": "釧路で住宅が焼け1人死亡 住民の男性と連絡が取れず(HBCニュース北海道)",
-        "url": "https://news.yahoo.co.jp/articles/1a42729ab4a473b45b8c07bc03693ca9fabd1015?source=rss",
+        "title": "【４報】山形県山形市肴町の住宅火災 焼け跡から2人の遺体 隣接する住宅2棟に延焼 伊藤利美さんと母親の２人と連絡取れず(YBC山形放送)",
+        "url": "https://news.yahoo.co.jp/articles/1f16b2f68ab4af70220bf742f11e24beab3d6f98?source=rss",
         "isNew": false
       }
     ]
